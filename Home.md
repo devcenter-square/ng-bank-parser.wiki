@@ -4,4 +4,5 @@ This is a step by step tutorial/explanation about how to add your Parser to the 
 To begin, make a pull request.
 
 **Contents:**
+
 [Add your parser to the Global Banks array](https://github.com/devcenter-square/ng-bank-parser/wiki/Add-your-bank-parser-to-the-Global-Banks-array)
