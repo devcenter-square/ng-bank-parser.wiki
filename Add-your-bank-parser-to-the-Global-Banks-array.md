@@ -4,14 +4,14 @@ In the `lib/ng-bank-parsers/banks.rb`, information about your new parser must be
 
 The key is the used to recognize the bank. The name is the full name for the bank
 
-For example, if I wanted to add Global Bank excel parser, it will be
+For example, if I wanted to add Heritage Bank excel parser, it will be
 ```
 {
 		    key: "gtb",
 		    name: "Guaranty Trust Bank"
 		},{
-		    key: "glb",
-		    name: "Global Bank"
+		    key: "hb",
+		    name: "Heritage Bank"
 }
 ```
 
@@ -31,12 +31,12 @@ Putting all that together, now we have
 
 ```
 {
-		    key: "glb",
-		    name: "Global Bank",
+		    key: "hb",
+		    name: "Heritage Bank",
 		    parsers: [{
 				format: "excel",
-				valid: "lib/ng-bank-parser/fixtures/glb-excel-valid.xls",
-				invalid: "lib/ng-bank-parser/fixtures/glb-excel-invalid.pdf",
+				valid: "lib/ng-bank-parser/fixtures/hb-excel-valid.xls",
+				invalid: "lib/ng-bank-parser/fixtures/hb-excel-invalid.pdf",
 				extensions: ["xls",”xlsx”]
 			}]
 }
