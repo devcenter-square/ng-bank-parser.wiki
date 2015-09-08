@@ -19,13 +19,10 @@ For example, if I wanted to add Heritage Bank excel parser, it will be
 
 Parser information must be added to the banks file in a standard format that contains keys format, valid, invalid, extension.
 
-
-format - This is the generic name of this format. e.g excel
-
-valid - This is a link to a valid example file. The file must exist in the lib/ng-bank-parser/fixtures folder and it must match the key of the bank and the format of the parser. e.g glb-excel-valid.xls. Try to make this file as light as possible
-
-invalid - This is a link to a file that’ll fail the test (You can just copy any of the other invalid files). It must also match the name of the bank and the format of the parser. e.g glb-excel-invalid.pdf
-extensions - This is an array of extensions supported in the format. e.g [‘xls’,’xlsx’]
+* format - This is the generic name of this format. e.g excel
+* valid - This is a link to a valid example file. The file must exist in the lib/ng-bank-parser/fixtures folder and it must match the key of the bank and the format of the parser. e.g glb-excel-valid.xls. Try to make this file as light as possible
+* invalid - This is a link to a file that’ll fail the test (You can just copy any of the other invalid files). It must also match the name of the bank and the format of the parser. e.g glb-excel-invalid.pdf
+* extensions - This is an array of extensions supported in the format. e.g [‘xls’,’xlsx’]
 
 Putting all that together, now we have
 
