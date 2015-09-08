@@ -5,15 +5,16 @@ Currently we use a few gems `nokogiri`, `roo`, `pdf-reader`, `pdf-unlocker`, `ac
 Add your parser file to the parsers folder. The file should be named in the same format i.e hb-excel-parser.rb. Your helpers or whatever else you need should be in a folder with the same name. e.g hb-excel-parser/helpers.rb
 
 Class Name Format: Bank Name + Parser Format e.g HbExcel
-Parse Method: Your new class must return a parse method that takes a path and password (password should be initialized to nil)
+Parse Method: Your new class must return a parse method that takes a path and password (password should be initialized to nil if you don't need one.)
 
 For example:
 ```
 module NgBankParser
-		class HbExcel
+	class HbExcel
 			def self.parse
 			end
-                 end
+        end
 end
+
 ```
 	
