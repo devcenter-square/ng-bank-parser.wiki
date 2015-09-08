@@ -1,4 +1,5 @@
-In the `lib/ng-bank-parsers/banks.rb`, information about your new parser must be input. This is to run the tests and to power the API to show gem support. You can add a completely new bank or another format for an existing bank. 
+In the `lib/ng-bank-parsers/banks.rb`, information about your new parser must be input. This is to run the tests and to power the API to show supported banks.
+You can add a completely new bank or another format for an existing bank. 
 
 **Adding a new bank**
 
